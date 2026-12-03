@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "HomeView Software 27.2.2 (24V560)",
+    "link": "https://developer.apple.com/news/releases/release-20261202a/"
+  },
+  {
     "date": "2026-11-30",
     "title": "iOS 27.3 beta 3 (24C5058a)",
     "link": "https://developer.apple.com/news/releases/release-20261130f/"
@@ -38,10 +43,5 @@
     "date": "2026-11-19",
     "title": "iOS 27.3 beta 2 v2 (24C5049f)",
     "link": "https://developer.apple.com/news/releases/release-20261119a/"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "HomeView Software 27.2.1 (24V553)",
-    "link": "https://developer.apple.com/news/releases/release-20261118a/"
   }
 ]
