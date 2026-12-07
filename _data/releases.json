@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "iOS 27.3 RC (24C65)",
+    "link": "https://developer.apple.com/news/releases/release-20261207g/"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "iPadOS 27.3 RC (24C65)",
+    "link": "https://developer.apple.com/news/releases/release-20261207f/"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "macOS 27.3 RC (26C60)",
+    "link": "https://developer.apple.com/news/releases/release-20261207e/"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "tvOS 27.3 RC (24K311)",
+    "link": "https://developer.apple.com/news/releases/release-20261207d/"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "visionOS 27.3 RC (24N310)",
+    "link": "https://developer.apple.com/news/releases/release-20261207c/"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "watchOS 27.3 RC (24S309)",
+    "link": "https://developer.apple.com/news/releases/release-20261207b/"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "iPadOS 26.7.4 (23H226)",
+    "link": "https://developer.apple.com/news/releases/release-20261207a/"
+  },
+  {
     "date": "2026-12-02",
     "title": "HomeView Software 27.2.2 (24V560)",
     "link": "https://developer.apple.com/news/releases/release-20261202a/"
@@ -8,40 +43,5 @@
     "date": "2026-11-30",
     "title": "iOS 27.3 beta 3 (24C5058a)",
     "link": "https://developer.apple.com/news/releases/release-20261130f/"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "iPadOS 27.3 beta 3 (24C5058a)",
-    "link": "https://developer.apple.com/news/releases/release-20261130e/"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "macOS 27.3 beta 3 (26C5056a)",
-    "link": "https://developer.apple.com/news/releases/release-20261130d/"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "tvOS 27.3 beta 3 (24K5307a)",
-    "link": "https://developer.apple.com/news/releases/release-20261130c/"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "visionOS 27.3 beta 3 (24N5307a)",
-    "link": "https://developer.apple.com/news/releases/release-20261130b/"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "watchOS 27.3 beta 3 (24S5304a)",
-    "link": "https://developer.apple.com/news/releases/release-20261130a/"
-  },
-  {
-    "date": "2026-11-19",
-    "title": "iPadOS 27.3 beta 2 v2 (24C5049f)",
-    "link": "https://developer.apple.com/news/releases/release-20261119b/"
-  },
-  {
-    "date": "2026-11-19",
-    "title": "iOS 27.3 beta 2 v2 (24C5049f)",
-    "link": "https://developer.apple.com/news/releases/release-20261119a/"
   }
 ]
