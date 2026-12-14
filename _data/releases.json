@@ -1,42 +1,42 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "iOS 27.3 (24C69)",
+    "link": "https://developer.apple.com/news/releases/release-20261214g/"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "iPadOS 27.3 (24C69)",
+    "link": "https://developer.apple.com/news/releases/release-20261214f/"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "macOS 27.3 (26C62)",
+    "link": "https://developer.apple.com/news/releases/release-20261214e/"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "tvOS 27.3 (24K312)",
+    "link": "https://developer.apple.com/news/releases/release-20261214d/"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "visionOS 27.3 (24N311)",
+    "link": "https://developer.apple.com/news/releases/release-20261214c/"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "watchOS 27.3 (24S310)",
+    "link": "https://developer.apple.com/news/releases/release-20261214b/"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "iPadOS 26.7.4 (23H226)",
+    "link": "https://developer.apple.com/news/releases/release-20261214a/"
+  },
+  {
     "date": "2026-12-10",
     "title": "HomeView Software 27.3 (24V669)",
     "link": "https://developer.apple.com/news/releases/release-20261210a/"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "iOS 27.3 RC (24C65)",
-    "link": "https://developer.apple.com/news/releases/release-20261207g/"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "iPadOS 27.3 RC (24C65)",
-    "link": "https://developer.apple.com/news/releases/release-20261207f/"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "macOS 27.3 RC (26C60)",
-    "link": "https://developer.apple.com/news/releases/release-20261207e/"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "tvOS 27.3 RC (24K311)",
-    "link": "https://developer.apple.com/news/releases/release-20261207d/"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "visionOS 27.3 RC (24N310)",
-    "link": "https://developer.apple.com/news/releases/release-20261207c/"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "watchOS 27.3 RC (24S309)",
-    "link": "https://developer.apple.com/news/releases/release-20261207b/"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "iPadOS 26.7.4 (23H226)",
-    "link": "https://developer.apple.com/news/releases/release-20261207a/"
   }
 ]
