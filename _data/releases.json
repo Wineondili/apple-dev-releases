@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "iOS 27.4 beta (24D5036h)",
+    "link": "https://developer.apple.com/news/releases/release-20261215f/"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "iPadOS 27.4 beta (24D5036h)",
+    "link": "https://developer.apple.com/news/releases/release-20261215e/"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "macOS 27.4 beta (26D5036g)",
+    "link": "https://developer.apple.com/news/releases/release-20261215d/"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "tvOS 27.4 beta (24K5531f)",
+    "link": "https://developer.apple.com/news/releases/release-20261215c/"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "visionOS 27.4 beta (24N5531g)",
+    "link": "https://developer.apple.com/news/releases/release-20261215b/"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "watchOS 27.4 beta (24S5531e)",
+    "link": "https://developer.apple.com/news/releases/release-20261215a/"
+  },
+  {
     "date": "2026-12-14",
     "title": "iOS 27.3 (24C69)",
     "link": "https://developer.apple.com/news/releases/release-20261214g/"
@@ -8,35 +38,5 @@
     "date": "2026-12-14",
     "title": "iPadOS 27.3 (24C69)",
     "link": "https://developer.apple.com/news/releases/release-20261214f/"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "macOS 27.3 (26C62)",
-    "link": "https://developer.apple.com/news/releases/release-20261214e/"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "tvOS 27.3 (24K312)",
-    "link": "https://developer.apple.com/news/releases/release-20261214d/"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "visionOS 27.3 (24N311)",
-    "link": "https://developer.apple.com/news/releases/release-20261214c/"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "watchOS 27.3 (24S310)",
-    "link": "https://developer.apple.com/news/releases/release-20261214b/"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "iPadOS 26.7.4 (23H226)",
-    "link": "https://developer.apple.com/news/releases/release-20261214a/"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "HomeView Software 27.3 (24V669)",
-    "link": "https://developer.apple.com/news/releases/release-20261210a/"
   }
 ]
