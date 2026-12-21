@@ -1,42 +1,52 @@
 [
   {
-    "date": "2026-12-15",
-    "title": "iOS 27.4 beta (24D5036h)",
-    "link": "https://developer.apple.com/news/releases/release-20261215f/"
+    "date": "2026-12-21",
+    "title": "iOS 27.3.1 (24C101)",
+    "link": "https://developer.apple.com/news/releases/release-20261221k/"
   },
   {
-    "date": "2026-12-15",
-    "title": "iPadOS 27.4 beta (24D5036h)",
-    "link": "https://developer.apple.com/news/releases/release-20261215e/"
+    "date": "2026-12-21",
+    "title": "iPadOS 27.3.1 (24C101)",
+    "link": "https://developer.apple.com/news/releases/release-20261221j/"
   },
   {
-    "date": "2026-12-15",
-    "title": "macOS 27.4 beta (26D5036g)",
-    "link": "https://developer.apple.com/news/releases/release-20261215d/"
+    "date": "2026-12-21",
+    "title": "macOS 27.3.1 (26C91)",
+    "link": "https://developer.apple.com/news/releases/release-20261221i/"
   },
   {
-    "date": "2026-12-15",
-    "title": "tvOS 27.4 beta (24K5531f)",
-    "link": "https://developer.apple.com/news/releases/release-20261215c/"
+    "date": "2026-12-21",
+    "title": "tvOS 27.3.1 (24K330)",
+    "link": "https://developer.apple.com/news/releases/release-20261221h/"
   },
   {
-    "date": "2026-12-15",
-    "title": "visionOS 27.4 beta (24N5531g)",
-    "link": "https://developer.apple.com/news/releases/release-20261215b/"
+    "date": "2026-12-21",
+    "title": "visionOS 27.3.1 (24N340)",
+    "link": "https://developer.apple.com/news/releases/release-20261221g/"
   },
   {
-    "date": "2026-12-15",
-    "title": "watchOS 27.4 beta (24S5531e)",
-    "link": "https://developer.apple.com/news/releases/release-20261215a/"
+    "date": "2026-12-21",
+    "title": "watchOS 27.3.1 (24S320)",
+    "link": "https://developer.apple.com/news/releases/release-20261221f/"
   },
   {
-    "date": "2026-12-14",
-    "title": "iOS 27.3 (24C69)",
-    "link": "https://developer.apple.com/news/releases/release-20261214g/"
+    "date": "2026-12-21",
+    "title": "HomeView Software 27.3.1 (24V690)",
+    "link": "https://developer.apple.com/news/releases/release-20261221e/"
   },
   {
-    "date": "2026-12-14",
-    "title": "iPadOS 27.3 (24C69)",
-    "link": "https://developer.apple.com/news/releases/release-20261214f/"
+    "date": "2026-12-21",
+    "title": "iPadOS 26.7.5 (23H250)",
+    "link": "https://developer.apple.com/news/releases/release-20261221d/"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "iOS 18.7.13 (22H401)",
+    "link": "https://developer.apple.com/news/releases/release-20261221c/"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "iPadOS 18.7.13 (22H401)",
+    "link": "https://developer.apple.com/news/releases/release-20261221b/"
   }
 ]
